@@ -69,7 +69,7 @@ By focusing on **LIFO** (last-in, first-out) and **FIFO** (first-in, first-out) 
 3. **Run Tests**:
    - Execute the provided test file with:
      ```bash
-     python test_structures.py
+     python3 test_structures.py
      ```
    - Ensure all tests pass before submission.
 
@@ -77,7 +77,7 @@ By focusing on **LIFO** (last-in, first-out) and **FIFO** (first-in, first-out) 
    - Commit your work regularly.
    - Push to your feature branch.
    - Open a Pull Request (PR).
-   - Merge to `main` after review.
+   - Merge to `master` after review.
 
 ---
 
